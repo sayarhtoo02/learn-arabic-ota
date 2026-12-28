@@ -1,0 +1,95 @@
+{
+  "lesson_id": "26",
+  "title_mm": "သင်ခန်းစာ (၂၆) - فعل معروف / مجہول နှင့် لازم / متعدی",
+  "learning_session": {
+    "introduction": {
+      "text_mm": "ကြိယာများကို ခွဲခြားရာတွင် 'ပြုလုပ်သူ ပါ/မပါ' (Active/Passive) နှင့် 'ကံ လို/မလို' (Transitive/Intransitive) သည် အခြေခံဖြစ်သည်။ 'ထိုင်သည်' (Jalasa) သည် ကံ မလိုပါ (Lazim)။ 'ရိုက်သည်' (Daraba) သည် ကံ လိုသည် (Muta'addi)။ Passive Voice (Majhul) တွင် ကံပုဒ်သည် مرفوع ဖြစ်လာသည်ကို သတိပြုပါ။"
+    },
+    "grammar_points": [
+      {
+        "topic_mm": "လုပ်ဆောင်ချက်အရ فعل (ကြိယာ) နှစ်မျိုးရှိသည်",
+        "explanation_mm": "",
+        "examples": []
+      },
+      {
+        "topic_mm": "၁။ فعل معروف",
+        "explanation_mm": "ပြုလုပ်သူ (فاعل) သိရှိသော ကြိယာ။",
+        "examples": [
+          {
+            "arabic": "أکل خالد",
+            "burmese": "ခါလစ် စားခဲ့သည်"
+          }
+        ]
+      },
+      {
+        "topic_mm": "၂။ فعل مجہول",
+        "explanation_mm": "ပြုလုပ်သူ မသိရှိသော ကြိယာ။",
+        "examples": [
+          {
+            "arabic": "أکل الخبز",
+            "burmese": "ပေါင်မုန့် စားခြင်းခံရသည်"
+          }
+        ]
+      },
+      {
+        "topic_mm": "ထို့ပြင် فعل معروف သည် နှစ်မျိုးကွဲသည်",
+        "explanation_mm": "",
+        "examples": []
+      },
+      {
+        "topic_mm": "",
+        "explanation_mm": "فعل لازم - فاعل ဖြင့်သာ ပြည့်စုံပြီး مفعول မလိုသော ကြိယာ။",
+        "examples": [
+          {
+            "arabic": "جلس جمیل",
+            "burmese": "ဂျမီးလ် ထိုင်သည်"
+          }
+        ]
+      },
+      {
+        "topic_mm": "",
+        "explanation_mm": "فعل متعدی - مفعول (ခံရသူ) လိုအပ်သော ကြိယာ။",
+        "examples": [
+          {
+            "arabic": "ضرب الأستاذ التلمیذ",
+            "burmese": "ဆရာက တပည့်ကို ရိုက်သည်"
+          }
+        ]
+      },
+      {
+        "topic_mm": "စည်းမျဉ်း",
+        "explanation_mm": "فعل مجہول သည် فاعل အစား مفعول بہ ကို رفع ပေးသည်။ (၎င်းကို نائب فاعل ဟုခေါ်သည်)။",
+        "examples": []
+      }
+    ],
+    "vocabulary_list": []
+  },
+  "practice_session": {
+    "exercises": [
+      {
+        "id": "q1",
+        "type": "translate_to_burmese",
+        "question_mm": "فعل لازم ဆိုသည်မှာ ဘာလဲ။",
+        "model_answer_mm": "مفعول မလိုဘဲ فاعل ဖြင့်သာ ပြည့်စုံသော ကြိယာ။"
+      },
+      {
+        "id": "q2",
+        "type": "translate_to_burmese",
+        "question_mm": "ضرب زید တွင် ضرب သည် معروف လား၊ مجہول လား။",
+        "model_answer_mm": "မဂျ်ဟူးလ် (ဒုရိဘ - ရိုက်ခြင်းခံရသည်)"
+      },
+      {
+        "id": "q3",
+        "type": "true_false",
+        "question_mm": "فعل متعدی သည် مفعول بہ ကို လိုအပ်သည်။",
+        "correct_answer": true
+      },
+      {
+        "id": "q4",
+        "type": "true_false",
+        "question_mm": "فعل مجہول သည် فاعل ကို رفع ပေးသည်။",
+        "correct_answer": false
+      }
+    ]
+  }
+}

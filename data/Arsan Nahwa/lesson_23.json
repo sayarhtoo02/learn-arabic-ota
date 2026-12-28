@@ -1,0 +1,105 @@
+{
+  "lesson_id": "23",
+  "title_mm": "သင်ခန်းစာ (၂၃) - اسم معرب ၏ اعراب ပုံစံများ (၁)",
+  "learning_session": {
+    "introduction": {
+      "text_mm": "ဤအပိုင်းသည် အလွန်အရေးကြီးသည်။ သာမန် နာမ်များ (Zaid, Rajul) သည် ဓမ္မ၊ ဖသ်ဟ၊ ကစ်ရ (အတင်၊ အဖွင့်၊ အချ) သရများနှင့် အဆုံးသတ်သည်။ သို့သော် 'နှစ်ခုကိန်း' (Dual) ဖြစ်သွားလျှင် သရ မသုံးတော့ဘဲ အက္ခရာ (Alif, Ya) ကို သုံး၍ اعراب ပြောင်းရသည်။ 'ရဂျုလာန်' (Subject), 'ရဂျုလိုင်န်' (Object/Possessive)။"
+    },
+    "grammar_points": [
+      {
+        "topic_mm": "မှတ်ချက်",
+        "explanation_mm": "اسم معرب ၏ اعراب သည် တစ်ခါတစ်ရံ သရ (حرکت) ဖြင့် လာပြီး၊ တစ်ခါတစ်ရံ အက္ခရာ (حرف) ဖြင့် လာသည်။ စုစုပေါင်း ပုံစံ (၉) မျိုး ရှိသည်။",
+        "examples": []
+      },
+      {
+        "topic_mm": "၁။ مفرد منصرف صحیح (ပုံမှန်အနည်းကိန်း)၊ جاری مجریٰ صحیح (ဒလ်ဝုန် ကဲ့သို့ စာလုံး) နှင့် جمع مکسر (ပုံပျက်အများကိန်း) တို့၏ اعراب",
+        "explanation_mm": "",
+        "examples": []
+      },
+      {
+        "topic_mm": "",
+        "explanation_mm": "رفع သည် پیش (ဓမ္မ) ဖြင့်။ (",
+        "examples": [
+          {
+            "arabic": "جاء زید)",
+            "burmese": ""
+          }
+        ]
+      },
+      {
+        "topic_mm": "",
+        "explanation_mm": "نصب သည် زبر (ဖသ်ဟ) ဖြင့်။ (",
+        "examples": [
+          {
+            "arabic": "رأیت زیدا)",
+            "burmese": ""
+          }
+        ]
+      },
+      {
+        "topic_mm": "",
+        "explanation_mm": "جر သည် زیر (ကစ်ရ) ဖြင့်။ (",
+        "examples": [
+          {
+            "arabic": "مر رت بزید)",
+            "burmese": ""
+          }
+        ]
+      },
+      {
+        "topic_mm": "၂။ تثنیہ (နှစ်ခုကိန်း) ၏ اعراب",
+        "explanation_mm": "",
+        "examples": []
+      },
+      {
+        "topic_mm": "",
+        "explanation_mm": "رفع သည် الف ဖြင့်။ (",
+        "examples": [
+          {
+            "arabic": "رجلان)",
+            "burmese": ""
+          }
+        ]
+      },
+      {
+        "topic_mm": "",
+        "explanation_mm": "نصب နှင့် جر သည် ی ماقبل مفتوح (ရှေ့က ဖသ်ဟ၊ ယာအ် အသေ) ဖြင့်။ (",
+        "examples": [
+          {
+            "arabic": "رجلین)",
+            "burmese": ""
+          }
+        ]
+      }
+    ],
+    "vocabulary_list": []
+  },
+  "practice_session": {
+    "exercises": [
+      {
+        "id": "q1",
+        "type": "translate_to_burmese",
+        "question_mm": "رجلان ၏ اعراب အခြေအနေက ဘာလဲ။",
+        "model_answer_mm": "مرفوع (အလိဖ် ပါသောကြောင့်)"
+      },
+      {
+        "id": "q2",
+        "type": "translate_to_burmese",
+        "question_mm": "جمع مکسر (ဥပမာ - رجال) ၏ نصب အခြေအနေကို ပြပါ။",
+        "model_answer_mm": "رجالا (ဖသ်ဟ ဖြင့်)"
+      },
+      {
+        "id": "q3",
+        "type": "true_false",
+        "question_mm": "تثنیہ ၏ رفع အခြေအနေသည် و (ဝါအို) ဖြင့် ဖြစ်သည်။",
+        "correct_answer": false
+      },
+      {
+        "id": "q4",
+        "type": "true_false",
+        "question_mm": "زید သည် مفرد منصرف صحیح ဖြစ်သည်။",
+        "correct_answer": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "lesson_id": "6",
+  "title_mm": "သင်ခန်းစာ (၆) - معرفہ နှင့် نکرہ",
+  "learning_session": {
+    "introduction": {
+      "text_mm": "အင်္ဂလိပ်စာတွင် 'The' နှင့် 'A/An' ကဲ့သို့ပင်၊ အာရပ်စာတွင် معرفہ (Definite) နှင့် نکرہ (Indefinite) ရှိသည်။ အမည်များ (Names) နှင့် နာမ်စားများ (Pronouns) သည် အလိုအလျောက် معرفہ ဖြစ်သည်။ သာမန် နာမ်တစ်ခု (ဥပမာ - رجل) ကို معرفہ ဖြစ်စေလိုလျှင် ရှေ့က ال ထည့်ရသည် (الرجل)။"
+    },
+    "grammar_points": [
+      {
+        "topic_mm": "သတ်မှတ်ထားခြင်း ရှိမရှိအပေါ် မူတည်၍ اسم နှစ်မျိုးရှိသည်",
+        "explanation_mm": "معرفہ နှင့် نکرہ ။",
+        "examples": []
+      },
+      {
+        "topic_mm": "معرفہ",
+        "explanation_mm": "တိကျသော အရာကို ညွှန်ပြသော اسم ။ ၎င်း (၇) မျိုးရှိသည် - (၁) ضمیر (နာမ်စားများ၊",
+        "examples": [
+          {
+            "arabic": "ہو)။",
+            "burmese": "၂"
+          }
+        ]
+      },
+      {
+        "topic_mm": "نکرہ",
+        "explanation_mm": "တိကျခြင်းမရှိသော အရာကို ညွှန်ပြသော اسم ။",
+        "examples": [
+          {
+            "arabic": "فرس",
+            "burmese": "မြင်းတစ်ကောင် - မည်သည့်မြင်းမဆို ဖြစ်နိုင်သည်"
+          }
+        ]
+      },
+      {
+        "topic_mm": "မှတ်ချက်",
+        "explanation_mm": "معرفہ (၇) မျိုးမှလွဲ၍ ကျန် اسم အားလုံးသည် نکرہ ဖြစ်သည်။",
+        "examples": []
+      }
+    ],
+    "vocabulary_list": []
+  },
+  "practice_session": {
+    "exercises": [
+      {
+        "id": "q1",
+        "type": "translate_to_burmese",
+        "question_mm": "الرجل သည် معرفہ လား၊ نکرہ လား။",
+        "model_answer_mm": "معرفہ ဖြစ်သည်။"
+      },
+      {
+        "id": "q2",
+        "type": "translate_to_burmese",
+        "question_mm": "زید သည် မည်သည့် معرفہ အမျိုးအစား ဖြစ်သနည်း။",
+        "model_answer_mm": "علم (အမည်နာမ) ဖြစ်သည်။"
+      },
+      {
+        "id": "q3",
+        "type": "true_false",
+        "question_mm": "فرس (မြင်းတစ်ကောင်) သည် معرفہ ဖြစ်သည်။",
+        "correct_answer": false
+      },
+      {
+        "id": "q4",
+        "type": "true_false",
+        "question_mm": "معرفہ (၇) မျိုးရှိသည်။",
+        "correct_answer": true
+      }
+    ]
+  }
+}

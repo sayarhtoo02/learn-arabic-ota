@@ -1,0 +1,70 @@
+{
+  "lesson_id": "18",
+  "title_mm": "သင်ခန်းစာ (၁၈) - حال နှင့် ذو الحال",
+  "learning_session": {
+    "introduction": {
+      "text_mm": "Hal (ဟာလ်) ဆိုသည်မှာ '... လျက်' ဟု အဓိပ္ပါယ်ရသော အခြေအနေပြပုဒ် ဖြစ်သည်။ ဥပမာ - 'သူ ငိုလျက် လာသည်'၊ 'ရယ်လျက် ပြောသည်'။ အာရပ်စာတွင် Hal သည် အမြဲတမ်း Mansub (အဖွင့်သရ) ရှိသည်။"
+    },
+    "grammar_points": [
+      {
+        "topic_mm": "၆။ حال",
+        "explanation_mm": "فاعل သို့မဟုတ် مفعول بہ ၏ အခြေအနေကို ဖော်ပြသော اسم ။",
+        "examples": [
+          {
+            "arabic": "جاء سلیم راکبا",
+            "burmese": "စလီးမ်သည် စီးနင်းလျက် လာခဲ့သည်"
+          }
+        ]
+      },
+      {
+        "topic_mm": "ذو الحال",
+        "explanation_mm": "အခြေအနေ ဖော်ပြခံရသူ (فاعل သို့မဟုတ် مفعول) ကို ခေါ်သည်။",
+        "examples": []
+      },
+      {
+        "topic_mm": "စည်းမျဉ်း",
+        "explanation_mm": "ذو الحال သည် အများအားဖြင့် معرفہ ဖြစ်ပြီး၊ حال သည် نکرہ ဖြစ်သည်။",
+        "examples": []
+      },
+      {
+        "topic_mm": "စည်းမျဉ်း",
+        "explanation_mm": "حال သည် တစ်ခါတစ်ရံ ဝါကျ (جملہ) အနေဖြင့်လည်း လာနိုင်သည်။",
+        "examples": [
+          {
+            "arabic": "جاء یحییٰ یسعیٰ",
+            "burmese": "ယဟ်ယာသည် ပြေးလျက် လာခဲ့သည်"
+          }
+        ]
+      }
+    ],
+    "vocabulary_list": []
+  },
+  "practice_session": {
+    "exercises": [
+      {
+        "id": "q1",
+        "type": "translate_to_burmese",
+        "question_mm": "جاء سلیم راکبا တွင် حال သည် မည်သည့်စကားလုံးနည်း။",
+        "model_answer_mm": "راکبا"
+      },
+      {
+        "id": "q2",
+        "type": "translate_to_burmese",
+        "question_mm": "ذو الحال ဆိုသည်မှာ ဘာလဲ။",
+        "model_answer_mm": "အခြေအနေ ဖော်ပြခြင်းခံရသော သူ (Subject or Object)။"
+      },
+      {
+        "id": "q3",
+        "type": "true_false",
+        "question_mm": "حال သည် အမြဲတမ်း معرفہ ဖြစ်သည်။",
+        "correct_answer": false
+      },
+      {
+        "id": "q4",
+        "type": "true_false",
+        "question_mm": "راکبا သည် منصوب ဖြစ်သည်။",
+        "correct_answer": true
+      }
+    ]
+  }
+}

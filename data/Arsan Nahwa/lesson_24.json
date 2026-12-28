@@ -1,0 +1,125 @@
+{
+  "lesson_id": "24",
+  "title_mm": "သင်ခန်းစာ (၂၄) - اسم معرب ၏ اعراب ပုံစံများ (၂)",
+  "learning_session": {
+    "introduction": {
+      "text_mm": "Jama Muzakkar Salim (မွတ်စ်လိမူးန်) သည် ဝါအို ဖြင့် مرفوع ဖြစ်ပြီး၊ ယာအ် ဖြင့် منصوب/مجرور ဖြစ်သည်။ ထူးခြားသည်မှာ Jama Muannas Salim (မွတ်စ်လိမားတ်) သည် منصوب (အဖွင့်) နေရာတွင်လည်း 'ကစ်ရ' (အောက်မြစ်) သာ ယူသည်။ 'အဗူး၊ အခူး' (Asma Sittah) တို့သည် ဝါအို၊ အလိဖ်၊ ယာအ် (အာ၊ အီး၊ အူး) ပြောင်းလဲပုံကို မှတ်သားပါ။"
+    },
+    "grammar_points": [
+      {
+        "topic_mm": "၃။ جمع مذکر سالم (ပုံမှန် ကျား အများကိန်း) ၏ اعراب",
+        "explanation_mm": "",
+        "examples": []
+      },
+      {
+        "topic_mm": "",
+        "explanation_mm": "رفع သည် و (ဝါအို) ဖြင့်။ (",
+        "examples": [
+          {
+            "arabic": "مسلمون)",
+            "burmese": ""
+          }
+        ]
+      },
+      {
+        "topic_mm": "",
+        "explanation_mm": "نصب နှင့် جر သည် ی (ယာအ်) ဖြင့်။ (",
+        "examples": [
+          {
+            "arabic": "مسلمین)",
+            "burmese": ""
+          }
+        ]
+      },
+      {
+        "topic_mm": "၄။ جمع مؤنث سالم (ပုံမှန် မ အများကိန်း) ၏ اعراب",
+        "explanation_mm": "",
+        "examples": []
+      },
+      {
+        "topic_mm": "",
+        "explanation_mm": "رفع သည် پیش ဖြင့်။ (",
+        "examples": [
+          {
+            "arabic": "مسلمات)",
+            "burmese": ""
+          }
+        ]
+      },
+      {
+        "topic_mm": "",
+        "explanation_mm": "نصب နှင့် جر သည် زیر ဖြင့်။ (",
+        "examples": [
+          {
+            "arabic": "رأیت مسلماتِ)။",
+            "burmese": "မှတ်ချက် - نصب တွင် ဖသ်ဟ မဝင်ပါ"
+          }
+        ]
+      },
+      {
+        "topic_mm": "၅။ غیر منصرف ၏ اعراب",
+        "explanation_mm": "",
+        "examples": []
+      },
+      {
+        "topic_mm": "",
+        "explanation_mm": "رفع သည် پیش ဖြင့်၊",
+        "examples": []
+      },
+      {
+        "topic_mm": "",
+        "explanation_mm": "نصب နှင့် جر သည် زبر ဖြင့်။ (မှတ်ချက် - ကစ်ရ မဝင်ပါ)။",
+        "examples": []
+      },
+      {
+        "topic_mm": "၆။ اسمائے ستہ مکبرہ (ထူးခြားနာမ် ၆ လုံး",
+        "explanation_mm": "أب ၊ أخ ၊ حم ၊ ہن ၊ فم ၊ ذو) ၏ اعراب -",
+        "examples": []
+      },
+      {
+        "topic_mm": "",
+        "explanation_mm": "رفع သည် و ဖြင့် (أبوک)၊",
+        "examples": []
+      },
+      {
+        "topic_mm": "",
+        "explanation_mm": "نصب သည် الف ဖြင့် (أباک)၊",
+        "examples": []
+      },
+      {
+        "topic_mm": "",
+        "explanation_mm": "جر သည် ی ဖြင့် (أبیک)။",
+        "examples": []
+      }
+    ],
+    "vocabulary_list": []
+  },
+  "practice_session": {
+    "exercises": [
+      {
+        "id": "q1",
+        "type": "translate_to_burmese",
+        "question_mm": "رأیت مسلمات တွင် مسلمات ဘာကြောင့် အောက်မြစ် (ကစ်ရ) ဖြစ်နေသနည်း။",
+        "model_answer_mm": "جمع مؤنث سالم ဖြစ်ပြီး၊ نصب နေရာတွင် الكسرہ လာရသောကြောင့် ဖြစ်သည်။"
+      },
+      {
+        "id": "q2",
+        "type": "translate_to_burmese",
+        "question_mm": "أخ ၏ اعراب သုံးမျိုးကို ဥပမာပေးပါ။",
+        "model_answer_mm": "أخوک (رفع) ၊ أخاک (نصب) ၊ أخیک (جر)"
+      },
+      {
+        "id": "q3",
+        "type": "true_false",
+        "question_mm": "غیر منصرف တွင် جر (အောက်မြစ်) ဝင်နိုင်သည်။",
+        "correct_answer": false
+      },
+      {
+        "id": "q4",
+        "type": "true_false",
+        "question_mm": "مسلمون သည် مرفوع အခြေအနေ ဖြစ်သည်။",
+        "correct_answer": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "lesson_id": "28",
+  "title_mm": "သင်ခန်းစာ (၂၈) - فعل ကဲ့သို့ အလုပ်လုပ်သော اسم များ (၂)",
+  "learning_session": {
+    "introduction": {
+      "text_mm": "Ism Maf'ul (Passive Participle) သည် Passive Verb ကဲ့သို့ပင် Naib Fa'il ကို ယူသည်။ 'အရိုက်ခံရသော' (Madruub)။ Ism Tafdil (Elative) သည် 'ပို၍' သို့မဟုတ် 'အဆုံး' (Better/Best) ဟု အဓိပ္ပါယ်ရပြီး من (ထက်) နှင့် တွဲသုံးလေ့ရှိသည်။"
+    },
+    "grammar_points": [
+      {
+        "topic_mm": "၃။ اسم مفعول",
+        "explanation_mm": "ပြုလုပ်ခံရသူကို ပြသော اسم ။ ၎င်းသည် فعل مجہول ကဲ့သို့ အလုပ်လုပ်သည် (نائب فاعل ကို رفع ပေးသည်)။",
+        "examples": [
+          {
+            "arabic": "مقطوع الأنف",
+            "burmese": "နှာခေါင်း ဖြတ်ခံရသူ"
+          }
+        ]
+      },
+      {
+        "topic_mm": "၄။ صفت مشبہ",
+        "explanation_mm": "အမြဲတည်ရှိနေသော ဂုဏ်သတ္တိကို ပြသော اسم ။ ၎င်းသည် فعل لازم ကဲ့သို့ فاعل ကို رفع ပေးသည်။",
+        "examples": [
+          {
+            "arabic": "حسن ثیابہٗ",
+            "burmese": "သူ့အဝတ်အစားများ လှပသည်"
+          }
+        ]
+      },
+      {
+        "topic_mm": "၅။ اسم تفضیل",
+        "explanation_mm": "သာလွန်မှုကို ပြသော اسم (Comparative/Superlative)။",
+        "examples": [
+          {
+            "arabic": "أکبر من أخیہ",
+            "burmese": "သူ့အစ်ကိုထက် ပိုကြီးသည်"
+          }
+        ]
+      }
+    ],
+    "vocabulary_list": []
+  },
+  "practice_session": {
+    "exercises": [
+      {
+        "id": "q1",
+        "type": "translate_to_burmese",
+        "question_mm": "اسم مفعول သည် မည်သည့် فعل ကဲ့သို့ အလုပ်လုပ်သနည်း။",
+        "model_answer_mm": "فعل مجہول (Passive Verb) ကဲ့သို့။"
+      },
+      {
+        "id": "q2",
+        "type": "translate_to_burmese",
+        "question_mm": "أفضل (ပိုမြတ်သော) သည် ဘာလဲ။",
+        "model_answer_mm": "اسم تفضیل"
+      },
+      {
+        "id": "q3",
+        "type": "true_false",
+        "question_mm": "صفت مشبہ သည် مفعول بہ ကို نصب ပေးလေ့ရှိသည်။",
+        "correct_answer": false
+      },
+      {
+        "id": "q4",
+        "type": "true_false",
+        "question_mm": "اسم تفضیل ကို من နှင့် တွဲသုံးလေ့ရှိသည်။",
+        "correct_answer": true
+      }
+    ]
+  }
+}

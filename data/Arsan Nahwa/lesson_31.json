@@ -1,0 +1,70 @@
+{
+  "lesson_id": "31",
+  "title_mm": "သင်ခန်းစာ (၃၁) - حروف تفسیر ၊ مصدریہ ၊ استفہام",
+  "learning_session": {
+    "introduction": {
+      "text_mm": "Istifham (မေးခွန်း) စကားလုံးများကို မှတ်သားပါ။ 'ဟလ်' (Hal) နှင့် 'အ' (A) သည် Yes/No မေးခွန်းများ ဖြစ်သည်။ 'မန်' (Man) သည် Who၊ 'မာ' (Ma) သည် What ဖြစ်သည်။ Masdariyah စကားလုံးများ (An, Anna) သည် 'That' ဟု အဓိပ္ပါယ်ရပြီး ဝါကျတစ်ခုလုံးကို နာမ် (Noun Clause) အဖြစ် ပြောင်းပေးသည်။"
+    },
+    "grammar_points": [
+      {
+        "topic_mm": "حروف تفسیر",
+        "explanation_mm": "ရှင်းလင်းပြသော စကားလုံး (၂) လုံး - أی (ဆိုလိုသည်မှာ)၊ أن (ဟူ၍/က)။",
+        "examples": [
+          {
+            "arabic": "الغضنفر أی الأسد",
+            "burmese": ""
+          }
+        ]
+      },
+      {
+        "topic_mm": "حروف مصدریہ",
+        "explanation_mm": "ဝါကျကို مصدر အဓိပ္ပါယ် သက်ရောက်စေသော စကားလုံး (၃) လုံး - ما ၊ أن ၊ أن ။",
+        "examples": [
+          {
+            "arabic": "علمت أنک قائم",
+            "burmese": "သင် မတ်တတ်ရပ်နေသည်ကို ငါသိသည်"
+          }
+        ]
+      },
+      {
+        "topic_mm": "حروف استفہام",
+        "explanation_mm": "မေးခွန်းမေးသော စကားလုံး (၁၀) လုံး - أ ၊ ہل ၊ ما ၊ من ၊ أی ၊ متیٰ ၊ أیان ၊ أنیٰ ၊ أین ။",
+        "examples": [
+          {
+            "arabic": "من أنت",
+            "burmese": "သင်ဘယ်သူလဲ"
+          }
+        ]
+      }
+    ],
+    "vocabulary_list": []
+  },
+  "practice_session": {
+    "exercises": [
+      {
+        "id": "q1",
+        "type": "translate_to_burmese",
+        "question_mm": "أین ၏ အဓိပ္ပါယ်က ဘာလဲ။",
+        "model_answer_mm": "ဘယ်မှာလဲ (Where)"
+      },
+      {
+        "id": "q2",
+        "type": "translate_to_burmese",
+        "question_mm": "غضنفر ဆိုသည်မှာ ဘာလဲဟု ရှင်းပြရာတွင် သုံးသော စကားလုံးမှာ...။",
+        "model_answer_mm": "أی (ဆိုလိုသည်မှာ)"
+      },
+      {
+        "id": "q3",
+        "type": "true_false",
+        "question_mm": "ہل သည် မေးခွန်းမေးသော စကားလုံး ဖြစ်သည်။",
+        "correct_answer": true
+      },
+      {
+        "id": "q4",
+        "type": "true_false",
+        "question_mm": "أن သည် حرف استفہام ဖြစ်သည်။",
+        "correct_answer": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "lesson_id": "30",
+  "title_mm": "သင်ခန်းစာ (၃၀) - جوازم နှင့် အခြား حروف များ",
+  "learning_session": {
+    "introduction": {
+      "text_mm": "Jawazim (Jazm ပေးသော အရာများ) သည် ကြိယာ၏ အဆုံးကို 'အသတ်' (Sukun) ဖြစ်စေသည်။ لم (လမ်) သည် အတိတ်ကာလ ငြင်းပယ်မှု (Did not) ကို ပြပြီး၊ لا (လာ) သည် တားမြစ်ခြင်း (Do not) ကို ပြသည်။ 'ဘလာ' (Bala) သည် အငြင်းဝါကျကို ပြန်ချေပရာတွင် (Yes, indeed) ဟု သုံးသည်။"
+    },
+    "grammar_points": [
+      {
+        "topic_mm": "جوازم مضارع",
+        "explanation_mm": "فعل مضارع ကို جزم (သတ်) ပေးသော စကားလုံး (၅) လုံး - إن ၊ لم ၊ لما ၊ لام امر ၊ لائے نہی ။",
+        "examples": [
+          {
+            "arabic": "لم یضرب",
+            "burmese": "သူ မရိုက်ခဲ့ပါ"
+          },
+          {
+            "arabic": "لا تضرب",
+            "burmese": "မရိုက်နှင့်"
+          }
+        ]
+      },
+      {
+        "topic_mm": "حروف عاطفہ",
+        "explanation_mm": "စကားဆက်များ (၁၀ လုံး - ယခင်သင်ခန်းစာတွင် ဖော်ပြခဲ့ပြီး)။",
+        "examples": []
+      },
+      {
+        "topic_mm": "حروف ایجاب",
+        "explanation_mm": "အဖြေပေးရာတွင် သုံးသော စကားလုံးများ (၆) လုံး - نعم (ဟုတ်ကဲ့)၊ بلیٰ (ဟုတ်ပါသည်/ဘာလို့မဖြစ်ရမှာလဲ)၊ إی ၊ أجل ၊ جیر ၊ إن ။",
+        "examples": []
+      }
+    ],
+    "vocabulary_list": []
+  },
+  "practice_session": {
+    "exercises": [
+      {
+        "id": "q1",
+        "type": "translate_to_burmese",
+        "question_mm": "لم یضرب ၏ အဓိပ္ပါယ်ကို ပြောပါ။",
+        "model_answer_mm": "သူ မရိုက်ခဲ့ပါ။ (Did not strike)"
+      },
+      {
+        "id": "q2",
+        "type": "translate_to_burmese",
+        "question_mm": "لا تضرب သည် ဘာလဲ။",
+        "model_answer_mm": "لائے نہی (တားမြစ်ခြင်း)"
+      },
+      {
+        "id": "q3",
+        "type": "true_false",
+        "question_mm": "لم သည် فعل مضارع ကို نصب ပေးသည်။",
+        "correct_answer": false
+      },
+      {
+        "id": "q4",
+        "type": "true_false",
+        "question_mm": "نعم သည် حرف ایجاب ဖြစ်သည်။",
+        "correct_answer": true
+      }
+    ]
+  }
+}
